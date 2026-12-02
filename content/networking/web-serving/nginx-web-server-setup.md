@@ -123,7 +123,7 @@ This wiki is a static site (Quartz output), then served by Nginx with HTTPS issu
 
 The vhost lives in `/etc/nginx/sites-available/wiki.farnetiandrea.it`, enabled via a symlink in `/etc/nginx/sites-enabled/`. 
 
-The other domain `farnetiandrea.it` (a small landing page + a reverse-proxied Node app called *OfficeGamble*) has its own file `/etc/nginx/sites-available/farnetiandrea.it`, one file per domain:
+The other domain `farnetiandrea.it` (a small static landing page that also reverse-proxies Grafana on `/metrics` and Kibana on `/logs`) has its own file `/etc/nginx/sites-available/farnetiandrea.it`, one file per domain:
 > [!example]- Real-world example: this wiki
 > ```nginx
 > # HTTP -> HTTPS redirect (added by Certbot)
